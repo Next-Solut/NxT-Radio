@@ -1,0 +1,4 @@
+web/node_modules/
+data/jammer.json
+.DS_Store
+Thumbs.db
